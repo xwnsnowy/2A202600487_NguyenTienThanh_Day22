@@ -19,8 +19,8 @@
 - **Mức độ rủi ro:** **CAO**.
 - **Lập luận:** Sản phẩm SVWorkspace can thiệp trực tiếp vào quá trình giáo dục bậc cao và đào tạo chuyên môn (đặc biệt là cho sinh viên khối ngành Y khoa và STEM); nếu AI sinh ra kết quả sai lệch hoặc ảo giác (hallucination) có thể dẫn đến việc hiểu sai kiến thức nghiêm trọng, do đó theo dự thảo/khung pháp lý AI của Việt Nam, ứng dụng này được xếp vào nhóm rủi ro Cao.
 
-## 4. Lịch: 4 mốc deadline cụ thể cần lên Notion
-1. **Deadline 1:** Hoàn thiện và nộp Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân (Nghị định 13) - *[Trước khi Launch MVP chính thức ra công chúng]*
-2. **Deadline 2:** Hoàn thiện và nộp Hồ sơ đánh giá tác động chuyển dữ liệu cá nhân ra nước ngoài (gửi API cho OpenAI/Anthropic/Google) - *[Cùng thời điểm với Deadline 1]*
-3. **Deadline 3:** Xây dựng cơ chế "Graceful Handover" / "Heatmap Fallback" để giảm thiểu rủi ro AI (theo yêu cầu nhóm rủi ro cao) - *[Hoàn thành trong giai đoạn "NOW" của roadmap]*
-4. **Deadline 4:** Rà soát định kỳ và cập nhật chính sách bảo mật, thông báo cho người dùng về việc dữ liệu được chia sẻ với AI bên thứ 3 - *[1 tuần trước khi mở rộng lượng user từ pilot 20 sinh viên lên 500 sinh viên]*
+## 4. 4 deadlines đã note vào Notion
+- [x] **1/1/2026** — PDPL hiệu lực (đã qua): Cần hoàn thiện Hồ sơ đánh giá tác động xử lý dữ liệu (DPIA) và gửi dữ liệu ra nước ngoài (CTIA).
+- [x] **1/3/2026** — Luật AI VN hiệu lực (đã qua): Đã xác định hệ thống ở mức CAO. Cần thiết kế "Graceful Handover" / "Heatmap Fallback" ngay trong MVP.
+- [ ] **2/8/2026** — EU AI Act high-risk (3 tháng nữa): Không có user EU nên hiện tại không áp dụng, nhưng note lại để rà soát khi mở rộng thị trường.
+- [ ] **1/3/2027** — Hết ân hạn (10 tháng nữa): Hoàn tất gửi Hồ sơ và đăng ký AI trên cổng của Bộ KH&CN cho hệ thống Rủi ro Cao.

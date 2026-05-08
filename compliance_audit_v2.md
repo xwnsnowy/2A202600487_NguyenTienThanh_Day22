@@ -2,7 +2,7 @@
 
 **Dự án:** Semantic Video Workspace
 **Vai trò:** Chuyên viên Tuân thủ pháp lý chuyên về startup AI Việt Nam
-**Ngày rà soát:** [Current Date]
+**Ngày rà soát:** 08/05/2026
 
 Sau khi rà soát toàn bộ tài liệu Đầu tư (Investor Package) bao gồm PRD, Marketing Materials, Data Flow và Tech Stack, dưới đây là danh sách 7 vi phạm pháp lý tiềm năng được phát hiện.
 
