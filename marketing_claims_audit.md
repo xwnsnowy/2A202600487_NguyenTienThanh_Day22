@@ -1,0 +1,9 @@
+# Mục đích: Rà soát và "bắt bệnh" các câu chữ marketing về AI trước khi public.
+
+| Câu gốc (Marketing Claim) | Mức (A/B/C) | Evidence (Bằng chứng thực tế) | Honest version (Phiên bản trung thực & an toàn) |
+| :--- | :---: | :--- | :--- |
+| "Hệ thống AI của chúng tôi thay thế hoàn toàn chuyên gia y tế trong việc chẩn đoán và đưa ra phác đồ điều trị." | **C** | Không có. AI hiện tại chỉ có khả năng hỗ trợ phân tuyến (triage) và gợi ý dựa trên dữ liệu, không thể chịu trách nhiệm pháp lý thay bác sĩ. | "AI đóng vai trò trợ lý y tế thông minh, hỗ trợ phân tuyến bệnh nhân tự động và giúp bác sĩ có thêm cơ sở dữ liệu để ra quyết định nhanh chóng hơn." |
+| "Tính năng tìm kiếm ngữ nghĩa (Semantic Search) giúp trích xuất insight và định vị nội dung trong video chính xác đến từng giây." | **A** | Đã chứng minh được. Có demo thực tế sử dụng Whisper kết hợp kiến trúc RAG hoạt động mượt mà trên hệ thống. | *(Giữ nguyên, vì đã có đủ data và demo thực tế)* |
+| "Tích hợp AI giúp tăng 50% hiệu suất làm việc của toàn bộ đội ngũ nhân sự ngay trong tuần đầu tiên." | **B** | Đã test ở quy mô lab hoặc một nhóm nhỏ (chưa chứng minh được trên quy mô "toàn bộ đội ngũ" và mốc thời gian "tuần đầu tiên" còn rủi ro). | "Tự động hóa các tác vụ lặp đi lặp lại, kỳ vọng giúp đội ngũ tiết kiệm đáng kể thời gian và tối ưu hóa hiệu suất làm việc." |
+| "Thuật toán dự đoán chính xác 100% xu hướng thị trường và hành vi người dùng." | **C** | Thổi phồng (vùng Điều 198). Không một mô hình học máy nào có thể đạt độ chính xác tuyệt đối 100% với dữ liệu biến động liên tục. | "Thuật toán phân tích dữ liệu lịch sử để đưa ra các dự báo có độ tin cậy cao, hỗ trợ team Product ra quyết định bám sát xu hướng thị trường." |
+| "Hệ thống tự động generate báo cáo tổng kết trong chưa đầy 3 giây." | **A** | Có log hệ thống chứng minh thời gian phản hồi (response time) của LLM pipeline luôn ở mức dưới 3s cho một báo cáo tiêu chuẩn. | *(Giữ nguyên)* |
